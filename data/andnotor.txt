@@ -1,0 +1,15 @@
+int x is 5
+int y is 5
+int z is 10
+
+if x = y and y < z then
+  print "x equals y and y is less than z"
+end
+
+if x = z or y = z then
+  print "either x or y equals z"
+end
+
+if not x = z then
+  print "x is not equal to z"
+end

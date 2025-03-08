@@ -1,0 +1,13 @@
+int a is 10
+int b is 5
+if a > b then
+  print "a is greater than b"
+end
+
+if b < a then
+  print "b is less than a"
+end
+
+if a = 10 then
+  print "a is ten"
+end

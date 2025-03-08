@@ -1,0 +1,7 @@
+if true then
+  print "This is always true"
+end
+
+if false then
+  print "This should not print"
+end

@@ -1,0 +1,6 @@
+int a is 7
+int b is 7
+
+if a = b then
+  print "a equals b"
+end

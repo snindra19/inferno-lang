@@ -1,0 +1,15 @@
+int a is 3
+int b is 3
+int c is 5
+
+if a = b and b < c then
+  print "a equals b and b is less than c"
+end
+
+if a = c or b = c then
+  print "a or b equals c"
+end
+
+if not a = c then
+  print "a is not equal to c"
+end

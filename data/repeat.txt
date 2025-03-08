@@ -1,0 +1,4 @@
+int i is 0
+repeat 3 do
+  print "looping"
+end

@@ -1,0 +1,8 @@
+int counter is 1
+
+while counter less 5 do
+  print counter
+  counter is counter add 1
+end
+
+print "Done counting"

@@ -1,0 +1,10 @@
+int x is 10
+int y is 5
+int z is x add y
+print z
+int a is x multiply y
+print a
+int b is x divide y
+print b
+int c is x subtract y
+print c

@@ -1,0 +1,4 @@
+string greeting is "Hello"
+string name is "World"
+print greeting
+print name
